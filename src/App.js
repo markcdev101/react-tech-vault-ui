@@ -11,7 +11,7 @@ import GitHubIndex from './pages/GitRepositories/GitHub/Index';
 function App() {
   return (
     <div className="App">
-      <Router>
+      <Router basename={import.meta.env.BASE_URL}>
         <Layout>
           <Routes>
             <Route path="/" element={<Home />} />
